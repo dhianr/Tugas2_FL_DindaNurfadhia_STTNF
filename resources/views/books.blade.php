@@ -12,6 +12,7 @@
     <ul>
         <li>Judul buku: {{ $item['title'] }}</li>
         <li>Deskripsi: {{ $item['description'] }}</li>
+        <li>{{ $item['cover_photo'] }}</li>
         <li>Harga: Rp{{ $item['price'] }}</li>
         <li>Stok: {{ $item['stock'] }} tersedia</li>
     </ul>

@@ -8,11 +8,11 @@
 <body>
     <h1>Daftar Author</h1>
 
-    @foreach ($authors as $item)
+    @foreach ($authors as $author)
     <ul>
-        <li>ID: {{ $item ['id'] }}</li>
-        <li>Nama Author: {{ $item ['name'] }}</li>
-        <li>Deskripsi: {{ $item ['bio'] }}</li>
+        <li>ID: {{ $author ['id'] }}</li>
+        <li>Nama Author: {{ $author ['name'] }}</li>
+        <li>Deskripsi: {{ $author ['bio'] }}</li>
     </ul>
     
     @endforeach

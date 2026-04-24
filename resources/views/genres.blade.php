@@ -8,11 +8,10 @@
 <body>
     <h1>List Genre buku</h1>
 
-    @foreach ($genres as $item)
+    @foreach ($genres as $genre)
     <ul>
-        <li>ID: {{ $item['id'] }}</li>
-        <li>Nama Genre: {{ $item['name'] }}</li>
-        <li>Deskripsi Genre: {{ $item['description'] }}</li>
+        <li>Nama Genre: {{ $genre['name'] }}</li>
+        <li>Deskripsi Genre: {{ $genre['description'] }}</li>
     </ul>
     @endforeach
 </body>
